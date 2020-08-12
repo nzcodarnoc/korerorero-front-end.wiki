@@ -10,4 +10,9 @@ To do this we set `SELF_PATH` in .env like so:
 SELF_PATH=/front-end/
 # other env variable omitted for clarity #
 ```
-_this example is taken from https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example_
+<details>
+  <summary>Source</summary>
+  _https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example_
+</details>
+
+__

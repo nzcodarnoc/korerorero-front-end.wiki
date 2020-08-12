@@ -6,15 +6,15 @@ To counter this we need to tell the framework that some of the assets are locate
 
 To do this we set `SELF_PATH` in .env like so:
 
+<details>
+  <summary>/.env</summary>
+  
+  https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example
+</details>
 ```bash
 SELF_PATH=/front-end/
 # other env variable omitted for clarity #
 ```
-<details>
-  <summary>source</summary>
-  
-  https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example
-</details>
 
 Then, over in `next.config.js` we can tell the framework about the novel path.
 

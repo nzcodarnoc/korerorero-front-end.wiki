@@ -8,5 +8,5 @@ To do this we set `SELF_PATH` in .env like so:
 
 ```bash
 SELF_PATH=/front-end/
-<other env variable omitted for clarity>
+# other env variable omitted for clarity #
 ```

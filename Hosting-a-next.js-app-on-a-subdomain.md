@@ -20,7 +20,7 @@ SELF_PATH=/front-end/
 Then, over in `next.config.js` we can tell the framework about the novel path.
 
 <details>
-  <summary>source</summary>
+  <summary>/next.config.js</summary>
   
   https://github.com/nzcodarnoc/korerorero-front-end/blob/v0.3.1/next.config.js
 </details>

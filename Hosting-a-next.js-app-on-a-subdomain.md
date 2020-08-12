@@ -26,13 +26,13 @@ Then, over in `next.config.js` we can tell the framework about the novel path.
 </details>
 
 ```javascript
-// code omitted for clarity, see the source file for all the details #
+/* code omitted for clarity, see the source file for all the details */
 module.exports = {
-  // 
+  /* */
   assetPrefix: process.env.SELF_PATH,
   publicRuntimeConfig: {
     SELF_PATH: process.env.SELF_PATH,
-    //
+  /* */
   }
 };
 ```

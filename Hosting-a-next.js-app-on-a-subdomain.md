@@ -7,6 +7,6 @@ To counter this we need to tell the framework that some of the assets are locate
 To do this we set `SELF_PATH` in .env like so:
 
 ```bash
-SELF_PATH=/
-ORCHESTRATION_ENDPOINT= (and so on)
+SELF_PATH=/front-end/
+<other env variable omitted for clarity>
 ```

@@ -1,0 +1,12 @@
+When this app is deployed using the docker-compose config in korerorero-reverse-proxy it is served from `/front-end` rather than the root `/`.
+
+This breaks some assumptions about where things will be in the file hierarchy. 
+
+To counter this we need to tell the framework that some of the assets are located somewhere other than root `/`.
+
+To do this we set `SELF_PATH` in .env like so:
+
+```bash
+SELF_PATH=/
+ORCHESTRATION_ENDPOINT= (and so on)
+```

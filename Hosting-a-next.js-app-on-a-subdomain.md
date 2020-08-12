@@ -16,4 +16,24 @@ SELF_PATH=/front-end/
   https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example
 </details>
 
+Then, over in `next.config.js` we can tell the framework about the novel path.
+
+```
+# code omitted for clarity, see the source file for all the details #
+module.exports = {
+  # 
+  assetPrefix: process.env.SELF_PATH,
+  publicRuntimeConfig: {
+    SELF_PATH: process.env.SELF_PATH,
+    #
+  }
+};
+<details>
+  <summary>source</summary>
+  
+  https://github.com/nzcodarnoc/korerorero-front-end/blob/v0.3.1/next.config.js
+</details>
+
+
+
 __

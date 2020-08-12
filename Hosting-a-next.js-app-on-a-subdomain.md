@@ -69,5 +69,7 @@ import { RECOGNIZER_HOST, RECOGNIZER_PATH, STATIC_PATH } from "../utils";
 const DOWNSAMPLING_WORKER = STATIC_PATH + 'downsampling_worker.js';
 /* */
 ```
- 
-__
+
+In the examples above `STATIC_PATH` is set by calling [[getConfig()|https://nextjs.org/docs/api-reference/next.config.js/runtime-configuration]] and getting the value of `SELF_PATH`.
+
+To be honest, dear reading, I cannot see the advantage of renaming the variable, but me-in-the-past thought it was a good idea. 

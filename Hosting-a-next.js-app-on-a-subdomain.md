@@ -11,9 +11,9 @@ SELF_PATH=/front-end/
 # other env variable omitted for clarity #
 ```
 <details>
-  <summary>Source</summary>
+  <summary>source</summary>
   
-  _https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example_
+  https://github.com/nzcodarnoc/korerorero-reverse-proxy/blob/v0.3.2/front-end.env.example
 </details>
 
 __
